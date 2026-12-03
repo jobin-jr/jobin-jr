@@ -25,9 +25,12 @@ curl -sS https://lab.euprac.xyz/api/v1/status
 
 ---
 
-### Public Incident Response & Docs-as-Code Runbooks
+### Published Technical Tutorials, Articles & Incident Runbooks
 
-All operational procedures are tested against live Linux/Docker environments before publication:
+All tutorials and operational runbooks are tested against live Python/Linux/Docker environments before publication:
+
+- **Python 3.11+ Tutorial:** [**Serving HTML and JSON Safely in Python FastAPI Without Breaking Proxy Caches (`Accept`, `Vary`, & `pytest`)**](https://jobin-jr.github.io/articles/fastapi-content-negotiation-vary-cache/)
+- **Linux & Docker Architecture:** [**Why Host Firewalls Silently Fail Around Docker (And Why `DOCKER-USER` Beats `iptables: false`)**](https://jobin-jr.github.io/articles/why-ufw-fails-with-docker/)
 
 | Runbook | Failure Mode & Scope | Stack |
 | :--- | :--- | :--- |
