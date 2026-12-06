@@ -6,7 +6,7 @@ Hands-on systems administrator, backend developer, and technical documentation a
 
 - **Portfolio & Architecture:** [jobin-jr.github.io](https://jobin-jr.github.io)
 - **Live Hardened Edge Lab:** [lab.euprac.xyz](https://lab.euprac.xyz) · [`/health`](https://lab.euprac.xyz/health) · [`/api/v1/status`](https://lab.euprac.xyz/api/v1/status) · [`/dashboard`](https://lab.euprac.xyz/dashboard)
-- **LinkedIn:** [linkedin.com/in/jobin-jr](https://www.linkedin.com/in/jobin-jr) · **Email:** [jobinxd04@gmail.com](mailto:jobinxd04@gmail.com)
+- **LinkedIn:** [linkedin.com/in/jobin-jr](https://www.linkedin.com/in/jobin-jr) · **Email:** [jobinjohnreena@gmail.com](mailto:jobinjohnreena@gmail.com)
 
 ---
 
