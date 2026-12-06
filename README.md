@@ -45,6 +45,6 @@ All tutorials and operational runbooks are tested against live Python/Linux/Dock
 
 ### Core Technical Stack
 
-- **Linux & Networking:** Ubuntu/Debian administration, `systemd`, `journalctl`, WireGuard private transit (`MTU 1400`), `iptables` / `nftables` / `DOCKER-USER` firewall chains, Cloudflare DNS/WAF/TLS 1.3, TCP/IP diagnostics (`ss`, `dig`, `curl`, `mtr`), daily Windows 11 administration.
+- **Linux & Networking:** Ubuntu/Debian administration, `systemd`, `journalctl`, WireGuard private transit (`MTU 1400`), `iptables` / `nftables` / `DOCKER-USER` firewall chains, Cloudflare DNS/WAF/TLS 1.3, TCP/IP diagnostics (`ss`, `dig`, `curl`, `mtr`), Windows 10/11 desktop administration.
 - **Languages, APIs & Testing:** Python 3.11+ (`FastAPI`, REST APIs, webhook integrations, CLI scripts), Java (`JDK 21/25`, `JUnit 5` automated test suites with `63/63` passing in `InpracTierGate`, Paper/Leaf/Velocity APIs), Bash / POSIX shell, regex, JSON/XML, SQL (`PostgreSQL`, `MySQL`).
 - **Cloud, Containers & Security:** GCP, Azure, Oracle Cloud (OCI), Contabo KVM VPS; Docker & Docker Compose (non-root builds, cgroups v2); GitHub Actions CI, Trivy vulnerability scanning, automated off-host backups.
